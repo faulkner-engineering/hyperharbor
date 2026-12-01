@@ -24,7 +24,7 @@ tauri-build = { version = "2", features = [] }
 tauri = { version = "2", features = [] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-mdns-sd = "0.21.4"
+mdns-sd = "0.22.0"
 gethostname = "1.1.0"
 thiserror = "2.0.21"
 reqwest = { version = "0.13.5", default-features = false, features = ["json", "rustls", "stream"] }
